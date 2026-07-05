@@ -1,0 +1,42 @@
+{
+  "title": "مسودة AI",
+  "app.description": "مساحة عمل مدعومة بالذكاء الاصطناعي",
+
+  "notes.myNotes": "ملاحظاتي",
+  "notes.search": "ابحث عن ملاحظة...",
+  "notes.create": "إنشاء ملاحظة",
+  "notes.back": "رجوع",
+  "notes.delete": "حذف",
+  "notes.deleteNote": "حذف الملاحظة",
+  "notes.deleteDescription": "هل أنت متأكد أنك تريد حذف هذه الملاحظة؟ لا يمكن التراجع عن هذا الإجراء.",
+  "notes.cancel": "إلغاء",
+  "notes.confirmDelete": "تأكيد الحذف",
+  "notes.translate": "ترجمة",
+  "notes.summarize": "تلخيص",
+  "notes.changeTone": "تغيير النبرة",
+  "notes.selectTone": "اختر النبرة",
+  "notes.tone.formal": "رسمي",
+  "notes.tone.casual": "عادي",
+  "notes.tone.comedy": "فكاهي",
+  "notes.untitled": "ملاحظة بلا عنوان",
+  "notes.placeholder": "ابدأ بكتابة أفكارك هنا...",
+  "notes.loading": "جارٍ تحميل تفاصيل الملاحظة...",
+
+  "autosave.saving": "جارٍ الحفظ...",
+  "autosave.saved": "تم الحفظ",
+  "autosave.unsaved": "تغييرات غير محفوظة",
+
+  "toast.translated": "تمت ترجمة الملاحظة بنجاح",
+  "toast.translateFail": "فشل في ترجمة الملاحظة",
+  "toast.summarized": "تم تلخيص الملاحظة بنجاح",
+  "toast.summarizeFail": "فشل في تلخيص الملاحظة",
+  "toast.rewritten": "تمت إعادة كتابة الملاحظة بنجاح",
+  "toast.rewriteFail": "فشل في إعادة كتابة الملاحظة",
+  "toast.deleted": "تم حذف الملاحظة بنجاح",
+
+  "notfound.title": "هذه الصفحة ضاعت في الطريق",
+  "notfound.body": "المسار الذي تبحث عنه غير موجود بعد.",
+  "notfound.backHome": "العودة إلى الرئيسية",
+
+  "footer.rights": "جميع الحقوق محفوظة، محمد نادر"
+}

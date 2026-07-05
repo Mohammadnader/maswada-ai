@@ -1,0 +1,55 @@
+import { Router, Request, Response, NextFunction, RequestHandler } from 'express';
+import rateLimit from 'express-rate-limit';
+import { requireAuth } from '../middlewares/auth';
+import { aiService } from '../services/ai.service';
+import { summarizeSchema, rewriteSchema, translateSchema } from '../validators/ai.schema';
+
+const router = Router();
+
+// Rate limit AI endpoints: max 10 requests per minute per IP
+const aiLimiter = rateLimit({
+  windowMs: 60 * 1000,
+  max: 10,
+  message: { error: 'Too many AI requests, please try again later.' },
+  standardHeaders: true,
+  legacyHeaders: false,
+});
+
+// All routes require authentication and rate limiting
+router.use(requireAuth);
+router.use(aiLimiter);
+
+// POST /api/ai/summarize - Summarize text or note
+router.post('/summarize', (async (req: Request, res: Response, next: NextFunction) => {
+  try {
+    const data = summarizeSchema.parse(req.body);
+    const result = await aiService.summarize(req.auth!.userId, data);
+    res.json(result);
+  } catch (error) {
+    next(error);
+  }
+}) as RequestHandler);
+
+// POST /api/ai/rewrite - Rewrite text or note
+router.post('/rewrite', (async (req: Request, res: Response, next: NextFunction) => {
+  try {
+    const data = rewriteSchema.parse(req.body);
+    const result = await aiService.rewrite(req.auth!.userId, data);
+    res.json(result);
+  } catch (error) {
+    next(error);
+  }
+}) as RequestHandler);
+
+// POST /api/ai/translate - Translate text or note
+router.post('/translate', (async (req: Request, res: Response, next: NextFunction) => {
+  try {
+    const data = translateSchema.parse(req.body);
+    const result = await aiService.translate(req.auth!.userId, data);
+    res.json(result);
+  } catch (error) {
+    next(error);
+  }
+}) as RequestHandler);
+
+export default router;

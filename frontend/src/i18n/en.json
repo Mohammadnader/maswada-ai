@@ -1,0 +1,42 @@
+{
+  "title": "Maswada AI",
+  "app.description": "AI-powered workspace",
+
+  "notes.myNotes": "My Notes",
+  "notes.search": "Search notes...",
+  "notes.create": "Create Note",
+  "notes.back": "Back",
+  "notes.delete": "Delete",
+  "notes.deleteNote": "Delete Note",
+  "notes.deleteDescription": "Are you sure you want to delete this note? This action cannot be undone.",
+  "notes.cancel": "Cancel",
+  "notes.confirmDelete": "Confirm Delete",
+  "notes.translate": "Translate",
+  "notes.summarize": "Summarize",
+  "notes.changeTone": "Change Tone",
+  "notes.selectTone": "Select Tone",
+  "notes.tone.formal": "Formal",
+  "notes.tone.casual": "Casual",
+  "notes.tone.comedy": "Humorous",
+  "notes.untitled": "Untitled Note",
+  "notes.placeholder": "Start typing your thoughts here...",
+  "notes.loading": "Loading note details...",
+
+  "autosave.saving": "Saving...",
+  "autosave.saved": "Saved",
+  "autosave.unsaved": "Unsaved changes",
+
+  "toast.translated": "Note translated successfully",
+  "toast.translateFail": "Failed to translate note",
+  "toast.summarized": "Note summarized successfully",
+  "toast.summarizeFail": "Failed to summarize note",
+  "toast.rewritten": "Note rewritten successfully",
+  "toast.rewriteFail": "Failed to rewrite note",
+  "toast.deleted": "Note deleted successfully",
+
+  "notfound.title": "This page drifted away",
+  "notfound.body": "The route you are looking for does not exist yet.",
+  "notfound.backHome": "Back to home",
+
+  "footer.rights": "All Rights Reserved, Mohammad Nader"
+}
